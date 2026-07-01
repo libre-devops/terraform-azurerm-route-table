@@ -37,3 +37,8 @@ output "subscription_id" {
   description = "Subscription id parsed from resource_group_id."
   value       = local.rg.subscription_id
 }
+
+output "tags" {
+  description = "The tags applied to the route table."
+  value       = azurerm_route_table.this.tags
+}
