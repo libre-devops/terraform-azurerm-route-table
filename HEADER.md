@@ -63,7 +63,8 @@ module "route_table" {
 - [`examples/minimal`](./examples/minimal) - a route table with a single default route to a firewall,
   associated with one subnet.
 - [`examples/complete`](./examples/complete) - a route table with several routes (VirtualAppliance,
-  VnetLocal, Internet, None) and BGP propagation disabled, associated with multiple subnets.
+  VnetLocal, Internet, None) and BGP propagation disabled, driving its subnets through the
+  `subnet-calculator` (one pinned by `netnum`) and associating only that pinned firewall subnet.
 
 ## Developing
 
