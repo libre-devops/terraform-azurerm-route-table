@@ -38,7 +38,7 @@ modules.
 ```hcl
 module "route_table" {
   source  = "libre-devops/route-table/azurerm"
-  version = "~> 4.0"
+  version = "~> 5.0"
 
   resource_group_id = module.rg.ids["rg-ldo-uks-prd-001"]
   location          = "uksouth"
